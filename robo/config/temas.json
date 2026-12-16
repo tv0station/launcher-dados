@@ -1,0 +1,477 @@
+{
+ "sobre": "Temas da aba Temas. Cada tema vira uma busca no TMDB (generos e/ou palavras-chave), so com titulos disponiveis nos streamings do Brasil, do mais bem avaliado para o menos. Generos: '35,10749' = os dois juntos; '28|12' = um ou outro. Palavras: nomes de palavras-chave do TMDB em ingles (o robo descobre o codigo sozinho). 'empresas': estudios do TMDB (ex.: Marvel Studios). Animes ficam fora dos temas, menos Animação e Baseados em games (eles tem ranking proprio).",
+ "padrao": {
+  "filmes": 40,
+  "series": 10,
+  "votos_filme": 300,
+  "votos_serie": 100
+ },
+ "grupos": [
+  {
+   "grupo": "Mundo do crime",
+   "cor": "#3E434C",
+   "temas": [
+    {
+     "nome": "Serial killers",
+     "palavras": [
+      "serial killer"
+     ],
+     "series": 20
+    },
+    {
+     "nome": "Prisões",
+     "palavras": [
+      "prison",
+      "prison escape",
+      "jail"
+     ]
+    },
+    {
+     "nome": "Máfia e gângsteres",
+     "palavras": [
+      "mafia",
+      "gangster",
+      "organized crime"
+     ],
+     "series": 20
+    },
+    {
+     "nome": "Assaltos e golpes",
+     "palavras": [
+      "heist",
+      "con artist",
+      "bank robbery",
+      "swindle"
+     ]
+    },
+    {
+     "nome": "Crime e policial",
+     "f_generos": "80",
+     "s_generos": "80",
+     "series": 20
+    }
+   ]
+  },
+  {
+   "grupo": "Suspense e terror",
+   "cor": "#5A1626",
+   "temas": [
+    {
+     "nome": "Mistério",
+     "f_generos": "9648",
+     "s_generos": "9648",
+     "series": 20
+    },
+    {
+     "nome": "Suspense psicológico",
+     "palavras": [
+      "psychological thriller"
+     ],
+     "series": 20
+    },
+    {
+     "nome": "Terror paranormal",
+     "f_generos": "27",
+     "palavras": [
+      "supernatural",
+      "paranormal",
+      "ghost",
+      "demonic possession",
+      "haunted house"
+     ],
+     "series": 20
+    },
+    {
+     "nome": "Monstros e predadores",
+     "palavras": [
+      "monster",
+      "creature",
+      "shark",
+      "giant monster",
+      "killer animal"
+     ]
+    },
+    {
+     "nome": "Vampiros, lobisomens, bruxas e zumbis",
+     "palavras": [
+      "vampire",
+      "werewolf",
+      "witch",
+      "zombie"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "Ação e aventura",
+   "cor": "#8A4612",
+   "temas": [
+    {
+     "nome": "Aventura",
+     "f_generos": "12",
+     "s_generos": "10759"
+    },
+    {
+     "nome": "Desastres e catástrofes",
+     "palavras": [
+      "natural disaster",
+      "disaster movie",
+      "earthquake",
+      "tsunami"
+     ],
+     "series": 0
+    },
+    {
+     "nome": "Sobrevivência",
+     "palavras": [
+      "survival"
+     ]
+    },
+    {
+     "nome": "Espiões",
+     "palavras": [
+      "spy",
+      "secret agent",
+      "espionage"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "Comédia e romance",
+   "cor": "#7A2E5E",
+   "temas": [
+    {
+     "nome": "Comédia",
+     "f_generos": "35",
+     "s_generos": "35",
+     "series": 20
+    },
+    {
+     "nome": "Besteirol americano",
+     "f_generos": "35",
+     "palavras": [
+      "teen comedy",
+      "sex comedy"
+     ],
+     "pais": "US",
+     "series": 0
+    },
+    {
+     "nome": "Comédia romântica",
+     "f_generos": "35,10749",
+     "s_palavras": [
+      "romantic comedy"
+     ]
+    },
+    {
+     "nome": "Romance",
+     "f_generos": "10749",
+     "s_palavras": [
+      "romance"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "Esportes e velocidade",
+   "cor": "#6E5A12",
+   "temas": [
+    {
+     "nome": "Esportes",
+     "palavras": [
+      "sport",
+      "sports",
+      "soccer",
+      "basketball",
+      "baseball",
+      "american football"
+     ]
+    },
+    {
+     "nome": "Lutas",
+     "palavras": [
+      "martial arts",
+      "boxing",
+      "mixed martial arts",
+      "kung fu",
+      "karate"
+     ]
+    },
+    {
+     "nome": "Carros e motos",
+     "palavras": [
+      "car race",
+      "street racing",
+      "racing",
+      "motorcycle",
+      "race car driver"
+     ],
+     "series": 0
+    }
+   ]
+  },
+  {
+   "grupo": "Para toda a família",
+   "cor": "#2E5A2E",
+   "temas": [
+    {
+     "nome": "Família",
+     "f_generos": "10751",
+     "s_generos": "10751",
+     "series": 20
+    },
+    {
+     "nome": "Natal",
+     "palavras": [
+      "christmas"
+     ],
+     "series": 0
+    },
+    {
+     "nome": "Animais",
+     "palavras": [
+      "dog",
+      "cat",
+      "horse",
+      "talking animal",
+      "animal protagonist"
+     ]
+    },
+    {
+     "nome": "Animação",
+     "f_generos": "16",
+     "s_generos": "16",
+     "series": 20
+    },
+    {
+     "nome": "Fé e religião",
+     "palavras": [
+      "christian film",
+      "christian faith",
+      "faith",
+      "bible",
+      "jesus christ"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "Guerra e faroeste",
+   "cor": "#4E3B2C",
+   "temas": [
+    {
+     "nome": "Guerra",
+     "f_generos": "10752",
+     "s_generos": "10768",
+     "series": 20
+    },
+    {
+     "nome": "Épicos e Idade Média",
+     "palavras": [
+      "middle ages",
+      "medieval",
+      "ancient rome",
+      "ancient greece",
+      "sword and sandal",
+      "knight"
+     ]
+    },
+    {
+     "nome": "Revolução e revolta popular",
+     "palavras": [
+      "revolution",
+      "rebellion",
+      "uprising",
+      "resistance",
+      "revolt",
+      "slave revolt",
+      "protest",
+      "french revolution",
+      "cuban revolution"
+     ]
+    },
+    {
+     "nome": "Política",
+     "palavras": [
+      "election",
+      "president",
+      "political thriller",
+      "white house",
+      "political corruption",
+      "senator"
+     ]
+    },
+    {
+     "nome": "Faroeste",
+     "f_generos": "37",
+     "s_generos": "37"
+    }
+   ]
+  },
+  {
+   "grupo": "Ficção e fantasia",
+   "cor": "#135A5E",
+   "temas": [
+    {
+     "nome": "Ficção científica",
+     "f_generos": "878",
+     "s_generos": "10765",
+     "series": 20
+    },
+    {
+     "nome": "Universo, espaço e viagem no tempo",
+     "palavras": [
+      "space",
+      "outer space",
+      "astronaut",
+      "space travel",
+      "time travel"
+     ]
+    },
+    {
+     "nome": "Máquinas, IA e alienígenas",
+     "palavras": [
+      "artificial intelligence (a.i.)",
+      "robot",
+      "alien",
+      "alien invasion",
+      "android",
+      "cyborg"
+     ]
+    },
+    {
+     "nome": "Fantasia",
+     "f_generos": "14",
+     "s_generos": "10765",
+     "series": 20
+    },
+    {
+     "nome": "Baseados em games",
+     "palavras": [
+      "based on video game"
+     ],
+     "filmes": 25,
+     "series": 6
+    }
+   ]
+  },
+  {
+   "grupo": "Super-heróis",
+   "cor": "#1F3F7A",
+   "temas": [
+    {
+     "nome": "Heróis DC",
+     "empresas": [
+      "DC",
+      "DC Entertainment",
+      "DC Films",
+      "DC Studios"
+     ]
+    },
+    {
+     "nome": "Heróis Marvel",
+     "empresas": [
+      "Marvel Studios",
+      "Marvel Entertainment",
+      "Marvel Television",
+      "Marvel Animation"
+     ],
+     "series": 20
+    },
+    {
+     "nome": "Outros heróis",
+     "palavras": [
+      "superhero"
+     ],
+     "sem_empresas": [
+      "Marvel Studios",
+      "Marvel Entertainment",
+      "Marvel Television",
+      "Marvel Animation",
+      "DC",
+      "DC Entertainment",
+      "DC Films",
+      "DC Studios"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "Vida real",
+   "cor": "#4A2E78",
+   "temas": [
+    {
+     "nome": "Motivação e reflexão",
+     "palavras": [
+      "inspirational story",
+      "motivational",
+      "feel good",
+      "life lessons",
+      "overcoming adversity",
+      "overcoming obstacles",
+      "perseverance",
+      "uplifting",
+      "heartwarming",
+      "second chance"
+     ]
+    },
+    {
+     "nome": "Baseados em fatos reais",
+     "palavras": [
+      "based on true story",
+      "biography",
+      "based on real person"
+     ]
+    },
+    {
+     "nome": "Drama",
+     "f_generos": "18",
+     "s_generos": "18",
+     "series": 20
+    },
+    {
+     "nome": "Profissões",
+     "palavras": [
+      "doctor",
+      "teacher",
+      "chef",
+      "firefighter",
+      "nurse",
+      "pilot"
+     ],
+     "series": 20
+    },
+    {
+     "nome": "Advogados, tribunal e julgamentos",
+     "palavras": [
+      "lawyer",
+      "courtroom",
+      "trial",
+      "legal drama"
+     ]
+    },
+    {
+     "nome": "Música e cantores",
+     "f_generos": "10402",
+     "sem_palavras": [
+      "concert film",
+      "concert",
+      "stand-up comedy"
+     ],
+     "s_palavras": [
+      "musician",
+      "singer",
+      "rock band"
+     ]
+    },
+    {
+     "nome": "Filmes nacionais",
+     "pais": "BR",
+     "votos_filme": 40,
+     "votos_serie": 15
+    }
+   ]
+  }
+ ]
+}

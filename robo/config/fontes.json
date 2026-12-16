@@ -1,0 +1,9 @@
+{
+ "sobre": "Paginas que o robo le uma vez por dia. Rankings do JustWatch escolhidos pelo vendedor. O nome e o logo do JustWatch nao aparecem na tela.",
+ "justwatch": {
+  "filmes_em_alta": "https://www.justwatch.com/br/streaming-charts?ct=monthly",
+  "series_em_alta": "https://www.justwatch.com/br/streaming-charts?ct=monthly&t=shows",
+  "melhores_filmes": "https://www.justwatch.com/br/filmes?monetization_types=FLATRATE&rating_imdb=4.8&sort_by=imdb_score",
+  "melhores_series": "https://www.justwatch.com/br/series?monetization_types=FLATRATE&rating_imdb=4.8&sort_by=imdb_score"
+ }
+}

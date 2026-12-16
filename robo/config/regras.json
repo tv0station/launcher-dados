@@ -1,0 +1,13 @@
+{
+ "sobre": "Regras do arquivo do dia.",
+ "ano_corte": 1980,
+ "votos_para_antigo": 3000,
+ "sobre_ano_corte": "Filme ou serie de antes de 1980 so entra se tiver pelo menos 'votos_para_antigo' votos no TMDB. Animes, desenhos e Sugestoes do ADM ficam livres da regra.",
+ "streamings_br": "flatrate|free|ads",
+ "em_alta": 10,
+ "rankings": 20,
+ "titulos_por_ator": 15,
+ "cinema_em_cartaz": 15,
+ "cinema_estreias": 12,
+ "dias_cache_detalhes": 7
+}
