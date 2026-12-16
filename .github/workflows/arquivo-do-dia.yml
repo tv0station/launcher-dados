@@ -1,0 +1,50 @@
+name: Arquivo do dia
+
+on:
+  schedule:
+    - cron: "17 8 * * *"   # todo dia por volta das 5h17 (horario de Brasilia)
+  workflow_dispatch: {}     # botao "Run workflow" para rodar na hora
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arquivo-do-dia
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Memoria do robo (para nao repetir pedidos ao TMDB)
+        uses: actions/cache@v4
+        with:
+          path: robo/cache
+          key: robo-cache-${{ github.run_id }}
+          restore-keys: robo-cache-
+
+      - name: Montar o arquivo do dia
+        env:
+          TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
+        run: python3 robo/robo.py --saida site
+
+      - name: Publicar (branch gh-pages, que o GitHub Pages mostra)
+        run: |
+          set -e
+          # guarda o arquivo de jogos que o Coletor mandou, se ja existir
+          if git fetch -q origin gh-pages --depth=1 2>/dev/null && git show origin/gh-pages:jogos.json > /tmp/jogos.json 2>/dev/null; then mv /tmp/jogos.json site/jogos.json; fi
+          touch site/.nojekyll
+          cd site
+          git init -q -b gh-pages
+          git config user.name "robo"
+          git config user.email "robo@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Arquivo do dia $(date -u +%F)"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages
